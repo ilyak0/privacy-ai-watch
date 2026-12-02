@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T06:02:32Z",
+  "generated_at": "2026-12-02T00:19:14Z",
   "stories": [
     {
       "id": "thomson-ross-copyright",
@@ -374,6 +374,21 @@
               "label": "IAPP — поиск публикаций",
               "kind": "discovery",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTGdCWjVPd29QVHQ4ay13YVEwWnZsaF9hZ2dQeVB2aWM1dzdjdWVlRVpBbGFDd2ZCd1ZycmVidFVpS3RLOWlKbFQtTFByUnFwNjVjVUZXeDd6ZUg2VkNwUHJ6RW5tVXdMaHFQcks1OTVJcFEweU5xalQ2VEM3YVc4ZklEOTZGNWRQOElYSllkQkhJQUV4X2VSMFNNLWg4dVNNUUNuZUxOclZnYWNmVkVtU1pXMm5zVzc5RE9Wa2U5bTEzajJDaWxEaWtn?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "ff5d09dde77f03e29d043af94714cb388577f41a346ff4c1394d0286cd1a9d02",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzRxbngtbFQ1RFFnYlNLekhwT1d3cEJQZThDaHo4akp0Y1ZkcUhVVTdKY2s4bnk0dldLdkhGX1VaVm1BSWpUcmJqUEpVa29WUnI3VVBiZFdvR3JWSjFHNVNKT3M3RHhtVlJMNHc0ZkxNS1hkZzFDRWN2LVBJZWlidGlDVjQ4MS1xYk5pV0M0TmpMYzV2bmxTdUhfa2QwUWNaVDczUGhuTGJPTnpjSHU5NktlWHItNTNSeU9DcVVuRTdOeF9rSDNHTUhB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzRxbngtbFQ1RFFnYlNLekhwT1d3cEJQZThDaHo4akp0Y1ZkcUhVVTdKY2s4bnk0dldLdkhGX1VaVm1BSWpUcmJqUEpVa29WUnI3VVBiZFdvR3JWSjFHNVNKT3M3RHhtVlJMNHc0ZkxNS1hkZzFDRWN2LVBJZWlidGlDVjQ4MS1xYk5pV0M0TmpMYzV2bmxTdUhfa2QwUWNaVDczUGhuTGJPTnpjSHU5NktlWHItNTNSeU9DcVVuRTdOeF9rSDNHTUhB?oc=5",
+          "title": "Beyond Silos: Building One Risk and Compliance Framework for GDPR, AI Act, NIS2 - IAPP",
+          "published_utc": "2026-12-01T09:16:02Z",
+          "first_seen_utc": "2026-12-02T00:18:32Z",
+          "sources": [
+            {
+              "label": "IAPP — поиск публикаций",
+              "kind": "discovery",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzRxbngtbFQ1RFFnYlNLekhwT1d3cEJQZThDaHo4akp0Y1ZkcUhVVTdKY2s4bnk0dldLdkhGX1VaVm1BSWpUcmJqUEpVa29WUnI3VVBiZFdvR3JWSjFHNVNKT3M3RHhtVlJMNHc0ZkxNS1hkZzFDRWN2LVBJZWlidGlDVjQ4MS1xYk5pV0M0TmpMYzV2bmxTdUhfa2QwUWNaVDczUGhuTGJPTnpjSHU5NktlWHItNTNSeU9DcVVuRTdOeF9rSDNHTUhB?oc=5"
             }
           ]
         }
