@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T21:32:32Z",
+  "generated_at": "2026-12-09T06:03:20Z",
   "stories": [
     {
       "id": "thomson-ross-copyright",
@@ -389,6 +389,21 @@
               "label": "IAPP — поиск публикаций",
               "kind": "discovery",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzRxbngtbFQ1RFFnYlNLekhwT1d3cEJQZThDaHo4akp0Y1ZkcUhVVTdKY2s4bnk0dldLdkhGX1VaVm1BSWpUcmJqUEpVa29WUnI3VVBiZFdvR3JWSjFHNVNKT3M3RHhtVlJMNHc0ZkxNS1hkZzFDRWN2LVBJZWlidGlDVjQ4MS1xYk5pV0M0TmpMYzV2bmxTdUhfa2QwUWNaVDczUGhuTGJPTnpjSHU5NktlWHItNTNSeU9DcVVuRTdOeF9rSDNHTUhB?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "0e89f42723b59cf3797ad691595d1bc4b769e87776ffd84fbcf940c2645d7142",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRzYTBOS0pndTJvVmE4ZVJzQWRNcy1wNEQzaUphYmNBSktRZlpBUEJJYjhrM2VfRFJQaDVsbU11RGVpdENMVFJwdUg0WDJtSGY5ZXc1d3NqaHNfWDlQaXByaXFuaVRVMmJUcjJuQjE4VVh4Wm5FZFdZU1p6Ty1rVzdrd3JFVU5nNlBTcWkxMmpIOW5oa2dxTGF5eGlPd3hKVW5TVFVKLWc1N1p4dkpJYVg3REQwUDlCbGJvZGZGTU9FSjg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRzYTBOS0pndTJvVmE4ZVJzQWRNcy1wNEQzaUphYmNBSktRZlpBUEJJYjhrM2VfRFJQaDVsbU11RGVpdENMVFJwdUg0WDJtSGY5ZXc1d3NqaHNfWDlQaXByaXFuaVRVMmJUcjJuQjE4VVh4Wm5FZFdZU1p6Ty1rVzdrd3JFVU5nNlBTcWkxMmpIOW5oa2dxTGF5eGlPd3hKVW5TVFVKLWc1N1p4dkpJYVg3REQwUDlCbGJvZGZGTU9FSjg?oc=5",
+          "title": "Building One Risk and Compliance Framework for GDPR, AI Act and NIS2 - IAPP",
+          "published_utc": "2026-12-08T06:29:28Z",
+          "first_seen_utc": "2026-12-09T06:02:37Z",
+          "sources": [
+            {
+              "label": "IAPP — поиск публикаций",
+              "kind": "discovery",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRzYTBOS0pndTJvVmE4ZVJzQWRNcy1wNEQzaUphYmNBSktRZlpBUEJJYjhrM2VfRFJQaDVsbU11RGVpdENMVFJwdUg0WDJtSGY5ZXc1d3NqaHNfWDlQaXByaXFuaVRVMmJUcjJuQjE4VVh4Wm5FZFdZU1p6Ty1rVzdrd3JFVU5nNlBTcWkxMmpIOW5oa2dxTGF5eGlPd3hKVW5TVFVKLWc1N1p4dkpJYVg3REQwUDlCbGJvZGZGTU9FSjg?oc=5"
             }
           ]
         }
