@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:36:43Z",
+  "generated_at": "2026-12-18T20:00:17Z",
   "stories": [
     {
       "id": "thomson-ross-copyright",
@@ -404,6 +404,21 @@
               "label": "IAPP — поиск публикаций",
               "kind": "discovery",
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRzYTBOS0pndTJvVmE4ZVJzQWRNcy1wNEQzaUphYmNBSktRZlpBUEJJYjhrM2VfRFJQaDVsbU11RGVpdENMVFJwdUg0WDJtSGY5ZXc1d3NqaHNfWDlQaXByaXFuaVRVMmJUcjJuQjE4VVh4Wm5FZFdZU1p6Ty1rVzdrd3JFVU5nNlBTcWkxMmpIOW5oa2dxTGF5eGlPd3hKVW5TVFVKLWc1N1p4dkpJYVg3REQwUDlCbGJvZGZGTU9FSjg?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "ebb5a1f8b35f441d1b44a156d31ffcd0a5b8ca756892535da35d7fa116ee7173",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelIzRWxpUnc0WEo0R01iZ3YtblpaTm1YS1BNckZWTzJKakRkcnNRbUhpb0Uyb3M2ckx4Y25oN1FmbmNSclVEbENaa2dvYXh2LXV3bmhVUG5EMm5mUkF3TDFscmRKWHJmOUV5U0pIV3NfYXhCMXgwOS1VdVRBWnBkOVplbFpvUERsSHE1blJNTFFWelV2?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelIzRWxpUnc0WEo0R01iZ3YtblpaTm1YS1BNckZWTzJKakRkcnNRbUhpb0Uyb3M2ckx4Y25oN1FmbmNSclVEbENaa2dvYXh2LXV3bmhVUG5EMm5mUkF3TDFscmRKWHJmOUV5U0pIV3NfYXhCMXgwOS1VdVRBWnBkOVplbFpvUERsSHE1blJNTFFWelV2?oc=5",
+          "title": "The EU AI Act deadline moved, the record-keeping obligation did not - IAPP",
+          "published_utc": "2026-12-09T16:45:47Z",
+          "first_seen_utc": "2026-12-18T19:59:41Z",
+          "sources": [
+            {
+              "label": "IAPP — поиск публикаций",
+              "kind": "discovery",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelIzRWxpUnc0WEo0R01iZ3YtblpaTm1YS1BNckZWTzJKakRkcnNRbUhpb0Uyb3M2ckx4Y25oN1FmbmNSclVEbENaa2dvYXh2LXV3bmhVUG5EMm5mUkF3TDFscmRKWHJmOUV5U0pIV3NfYXhCMXgwOS1VdVRBWnBkOVplbFpvUERsSHE1blJNTFFWelV2?oc=5"
             }
           ]
         }
