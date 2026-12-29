@@ -3333,6 +3333,27 @@
         "9e368d7ae0fe177985396d9a641067587b5b1fbc92ad78a1d16fbc9cd87aacae",
         "3df67600bb025125fb90f27b3213de84951b66b90b067f74b89829864c309f3d"
       ]
+    },
+    "2026-12-29": {
+      "issue_url": "https://github.com/ilyak0/privacy-ai-watch/issues/66",
+      "markers": [
+        "1957fe1e850497901a065cdc1ae955d87b6df516eef7fa9f9db984ae7a41921a",
+        "0ad6299c1fb1830fc7c6c746c6f0b099e4c16b6bfbeee3e0ea93d9586ef21beb",
+        "09003ded2000f51e2aa9d791eab60fb23becc9b4def0c437db5eb0e5dd8190ca",
+        "edadfa820843dab04d7ff7b821345c626717b54c2c133fb5cebea6dd1723490b",
+        "89517ecdc298a6907d8420cf4ce46d0e87e3615290fb81aa4bdf04422f61485b",
+        "543d895f29f429e54650b5c75bfbf1af754b84dcf9f4ee6550e674fc4489f9f6",
+        "17b11bb04cf8d97ef30433e3598ea06241fe32aa8db7b9a970898f7087efac99",
+        "8e6eff22db41ead22a0a6dcc5fb5a564887e9602fa518851a0d8bbfed1e1ce67",
+        "98be0806f745c97805990f9d21a44ec5093ae2309ba35c0d35dca622e9dc15b5",
+        "4034e7b2ace09086de783164a2b45a62b4b082ffa24e50d6bdbe1ccf756d6d29",
+        "71ef844d31c309cb354f4b6bd2c19737b45281f1f0e983da7140b5005b0e2615",
+        "758f553da310a2db4593286926a13cf92e3f2e02b73fdc9a32bc6b613b1b90c7",
+        "f1ea883f120616cf9f3ec727abc1eaa66e04fdfa038df2aa765dae174f65921d",
+        "e9ee10c7bb77a57dcdf44346fd164b6bc9ef00a9ae224544b0152cf9d0516d42",
+        "20ef8f16fc8bf7619158c741c1ca74e752ee8c32fb1f322f40f9ec015c85f2a1",
+        "d86d493b749bce606c4d8639ccf43d52a87ea534fc4865f412688ec81079b8e2"
+      ]
     }
   },
   "initialized_at": "2026-10-17T08:36:33Z",
@@ -3453,6 +3474,10 @@
       "first_seen": "2026-12-10T21:20:14Z",
       "notified": true
     },
+    "http://publication.pravo.gov.ru/document/0001202612280035": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
     "http://publication.pravo.gov.ru/document/0100202612100003": {
       "first_seen": "2026-12-10T21:20:14Z",
       "notified": true
@@ -3495,6 +3520,10 @@
     },
     "http://publication.pravo.gov.ru/document/2301202611100001": {
       "first_seen": "2026-11-10T13:45:52Z",
+      "notified": true
+    },
+    "http://publication.pravo.gov.ru/document/2500202612290002": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "http://publication.pravo.gov.ru/document/2701202612210009": {
@@ -3557,6 +3586,10 @@
       "first_seen": "2026-11-13T13:25:27Z",
       "notified": true
     },
+    "http://publication.pravo.gov.ru/document/4501202612290001": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
     "http://publication.pravo.gov.ru/document/4701202609280003": {
       "first_seen": "2026-10-18T09:53:26Z",
       "notified": true
@@ -3567,6 +3600,10 @@
     },
     "http://publication.pravo.gov.ru/document/4701202611120007": {
       "first_seen": "2026-11-12T13:59:02Z",
+      "notified": true
+    },
+    "http://publication.pravo.gov.ru/document/4800202612290015": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "http://publication.pravo.gov.ru/document/5001202612070006": {
@@ -5609,6 +5646,10 @@
       "first_seen": "2026-12-02T00:19:13Z",
       "notified": true
     },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zdFNrVjFDb2JmM205alZpZ3BRWFp3d2ZYRHRWM1IyZmRiU3UtSEE0TE5RZlpEaEoxN3pCcnAzTHNWTkdzMHhiUjRpM2J4WXktZ2FReU01ZWk?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92QjJUT3M2UDNlWmROb2tSbjBsX2x0b3IyUWlhQVlacUlzU19KTmlvVWFSaW92SzhOek5nZW5POEtYOWFIVFpTaXh1c0FoZzl4RFhtYXZQMUo?oc=5": {
       "first_seen": "2026-12-03T05:34:48Z",
       "notified": true
@@ -5751,6 +5792,10 @@
     },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3OEg4THFiaGJJV1ViWTI5WGFEUVZwQlgyNUdETm9uQXpkVFowdFV2UEF3QmNnM3Z5QzN3ajJST2g2V3ctYzY4TDhOYjVJOVRGQTV5UWlMbks?oc=5": {
       "first_seen": "2026-12-03T05:34:48Z",
+      "notified": true
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6VzJudlI2a08yODloOVc5UjlUY29iZDAtRDc4dHVsa2NiSWd0STItbWRpVmtoVF9PTjRTOUowSHFzejBXQ2E4ZVg4QTNIN1BaeXQ1UlFBRDY?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBWHdXS19Ma21zcXdjd2JYWUVldmxIZU5IdnFuZzVULTBmajdjY1hkc21rNUFoQTlYc3UyZG9kMVR5UHVCNjFlNEM3XzlGWG9nWDE5Ri1VQUs?oc=5": {
@@ -6501,6 +6546,10 @@
       "first_seen": "2026-10-24T09:47:21Z",
       "notified": true
     },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UMlNzUFdXMGdnODRyYXluemlYUWhxby1PT21kOE5YNlpPdmh1WW9KSmJQZ3NmbUJBd0NnZ01QejY2V19UM0xCa19vMHVZd3VSWE5jSkd3UE1PNUlqVVEwU0t2YzNZWTQyZFRGSWppZzBBWXRFa01sdHlUcEk?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE44b3Q3YW10ZXpIcWhmSy1xRHNFUUJFQnVMMmVST1g3ZzJzdFV0ckFFeE9jQWt1V05zZXJkYThYVEZ2VVN0NC1FeUlEb3BHVzUwVjJkc2JvTTJuZ2RyajhnVE1RMzhyVUIya283ZHZCcURXRFlzNDQ5NGdxQ2M?oc=5": {
       "first_seen": "2026-10-17T08:36:33Z",
       "notified": false
@@ -6623,6 +6672,10 @@
     },
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHJOajNITWIzcE5nZlV0QkZqT3ZyVVh1eldjSkxkWC01alVCR05wVE5JRUlNM0Itd1IzNzZDZjRZLUpEM21hQnBJYVBMU1lRY0l3cm9SVjgwR3c4MUxvcml6dHpuWXF5V19JdUU0bExpZXlzX21WTUFkb0w4cXFUbw?oc=5": {
       "first_seen": "2026-12-09T19:25:25Z",
+      "notified": true
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3VERWtMcnJWekJLYWdPS3ZwZjNOUExSakJPSEsyVVpoWDZjYnhxdTJaVFN5QkVzdTdCd08xZEFTNmdhdDJIT0x3WVRuSS1pMXpxcEMxSU5xcTVTdG9XNE9MYmFyb3NmeGFCd2ZMNGZXNVZvNVV0Nkl5U0hYdzZZOHh3?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVzdCdFJONDZfVTlRX0lXZ3hRYl9NSXEyRXlLR21HMFlHT2hmbURfNkJLZzdQeENpejRJaDZ5Nlc5aU9KWUx4ck0wUVY4NFhjRm9vWGhuVklNMi1wU29nWlpUT1lhU0dtMklmRmF4UkxhejNsb0lLcTZLMTVBa2xybGRR?oc=5": {
@@ -6867,6 +6920,10 @@
     },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTBZOElUUHJkYzlQd0NRUGFYaGc2YkV2N0tuUjZzeHRGRU9Ra3Rfb3lNR05makZqbE1HNGhIZi1wcUR6X0cwWU5KRDltOUlyeXRwMC1FU1czeWtYOHNRcEZzR2dxVUp1SlFFbW9IRGRkVzhYb2FoUmxCWkV5UV9RUkl2Wm1zSUt3RVE?oc=5": {
       "first_seen": "2026-12-28T14:49:32Z",
+      "notified": true
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXJ1blpyem9ZaXZfUG1WMENvSDVTWlV4UlAzdkFiVG9LdFhkeWRPNVQ5Q0gwMTRhTG9SWEZUNlZLakhHMUZBeDF3TFJxY19hQU13MV9JcmdtTUFOWnZGYnNtYzBYVXFlbEh4alMxaDV4ZDVaM1E1RlhSVTk4bXRJQjh4VWVfMHYxNXc?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2NQVExzcjRfRmhDYUl0OVl1R0tYYnNSeUIyR0dWTG9iS3NkbTYzcFlTbzctRnNVLTFWT2hhTFAzZ0dEa1U2TlFHR2dBNjFvcG9Ya3ExVElEbmI3bDRRNWJyOEV1TDJSTU5Oa0FtSHJIRTlqc1ljck9GN0lEVzNfU3V0LUhhUmtoMWc?oc=5": {
@@ -7419,6 +7476,10 @@
     },
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUpHWG1tdWpYQjJtcG51b0hQZVI3V0lmbDNqbjd2QmZNUXh5dldubF9WdEJ5cV90QkNPLVdWYTJMTVFVeXlRQS15eUdyd0c4a0pJc0R1c2hLcTd5VXFvbWRxeC1ZRUdEQVR1WWlpM0syUmJfYm1GYldDeHJqM2F2dWxyR0N4bGdrejh3VHBpWmJaRF9iajRsUg?oc=5": {
       "first_seen": "2026-10-27T10:57:21Z",
+      "notified": true
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWVRjY1JNNUhjUE1wNms3V2hpMHZmeTJWc19EQ2dZOHVDMW1ZdGhrVTRHZTEzRi1GMURRMERYZFBYVWUtb05rSmZqNTNMVG9Uc0x4RUdPM0dHQk9rYlpONVl1eVdlX3pkekU0WXFPQlZ3bEZPN2tOR1FjczMzUkQ2Y2Q0NDVjY3p5RmpzUktmbmVfRWliMnJGaA?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX3FqNEFaQm4tQVl4eG5oUkIzdWIzTkJkY2YtNzBmMkdCZHdYQkpIMXRnZDAxc1I1ZHZGb29oemJNREhnbVJhbGtMdGpGa3dyQUhPU3VjRXNOTVo5R1RvQWNQSzE5d3pNU0h6YmV1OTFnNlo2QnFZY1ZyaExxR0puNUZHaUNKU0NYXzNOazl4SUtpXzdzeFJ6SQ?oc=5": {
@@ -9031,6 +9092,10 @@
     },
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWNjeGZYTFFsSk5yd2ZQTndyUXJ0RmJueGs3M1lsZzA3R3U4dG5NTkNCYmd1RFM5bGQ5bDlpY19DUkxFMmpFVzF1SHMwNkc1OFB1dTZmMUNnME1QNlZ0RW52TEZuWXZvZlJHTXcyUTlVUi1QM1N2djhTZ1UyanJ1bER6OS11NVZfTTJIN0h4SkViUDI4M28zWFNaQ29LemVlSXNlODBPM1djUW96UHVpVElKU3kwLUtoaWd5YWMzZEIyRmRnQi1Z?oc=5": {
       "first_seen": "2026-12-09T19:25:25Z",
+      "notified": true
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDFuSVJ5VTRwMkM2clR2WkJMSVcyQmJrLWhicWVuMnEzeEVER1NuVlNWaWhKY09nX0lZb3pvNWcwNTRaazJ2R2FBWGlJMVE5TWdGSVVPeGp5N2NPZGU3NXBmVldoaGltdGZhWWpqeXB0UTlCcGtzZHBoLVNuSS13VTJuX3RwMVlNWjZTYzUweWwtTDRFaGhORFEtbUVxSzZRUmVFMExmeTNfbXBnbGEzU3VaZE8zNTNmN2hyanJVV2M1OWpyWnRR?oc=5": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWJxUnFRMWxxaktFRkZvdWQ3d1BPVnhZWW1mdVpsbXNESDJoVXhKdTgzQVRPVFNVY0NVZXFiNDFtbTgtT3lMbGRRNVNaZml0U0VQNU9vbVhYNFU5eC1fOXlMdndkSUVaRXktZlJVcG9QWEVJS3lGR01ieXJldjdmamxyNnpHVzhKVG1lNm5ERTJKSC1PT3lpbGpmYXpGbjdNdktyS0o1VGgteVlyRUZCYjE1X1ZWOW1MT3k1alBlNXl1UUZTNGM40gHMAUFVX3lxTE1rbzg4UEloSUl1Vk1XNzRaRURfOFBrTDdnYzdzeGt2blpqZVJVMnRBeWdLTVZ0bnZFdVVUNXZWTktBVDRhTXd4NUdobVNJbFpfc2NFdTF1di1MV2x1aV9Qa2tRNWs1RERGWkFyXzZxbk1LVFBCTE9WRU9PaTdnVUtzaFpVNjE3SmRHcDltZnpFQzVIbGRRU3luQVJKamU1azJOYkpUamZoYXN0TzRMUVJBMHg4cUFLUzlvdFdWSUsyUkRwdzNDYmhEQURkWQ?oc=5": {
@@ -10697,6 +10762,10 @@
       "first_seen": "2026-12-28T14:49:32Z",
       "notified": true
     },
+    "https://t.me/ai_and_law_rus/1243": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
     "https://t.me/ai_safety_digest/213": {
       "first_seen": "2026-10-17T08:36:33Z",
       "notified": false
@@ -11379,6 +11448,10 @@
     },
     "https://t.me/ilovedocs/3788": {
       "first_seen": "2026-12-26T11:55:52Z",
+      "notified": true
+    },
+    "https://t.me/ilovedocs/3789": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://t.me/lawyer_dataprivacy/768": {
@@ -14067,6 +14140,18 @@
     },
     "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": {
       "first_seen": "2026-12-28T14:49:32Z",
+      "notified": true
+    },
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+      "first_seen": "2026-12-29T13:57:06Z",
+      "notified": true
+    },
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+      "first_seen": "2026-12-29T13:57:06Z",
       "notified": true
     },
     "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it": {
